@@ -1,22 +1,26 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Normalize all text files to LF in the repo
+* text=auto eol=lf
 
-# Custom for Visual Studio
-*.cs     diff=csharp
-*.sln    merge=union
-*.csproj merge=union
-*.vbproj merge=union
-*.fsproj merge=union
-*.dbproj merge=union
+# Java / source files treated as text
+*.java  text
+*.xml   text
+*.properties text
+*.md    text
+*.txt   text
+*.yml   text
+*.yaml  text
 
-# Standard to msysgit
-*.doc	 diff=astextplain
-*.DOC	 diff=astextplain
-*.docx diff=astextplain
-*.DOCX diff=astextplain
-*.dot  diff=astextplain
-*.DOT  diff=astextplain
-*.pdf  diff=astextplain
-*.PDF	 diff=astextplain
-*.rtf	 diff=astextplain
-*.RTF	 diff=astextplain
+# Keep Windows scripts in CRLF (optional)
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Binary files (no text normalization)
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.class binary
+*.jar   binary
+*.zip   binary
+*.pdf   binary

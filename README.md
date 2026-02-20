@@ -1,46 +1,42 @@
-### The Snake
+# Snake Game (Enhanced Version)
 
-A simple snake game in java .
-Using Threads and Java Swing to display the game.
-The code is well commented, if you have any questions or want to continue this project feel free to do so 👌
+This project is an enhanced and modified version of the original **Snake Game** created by **Hexadeciman**.
 
-### How it looks:
-![alt tag](https://i.imgur.com/RVxiGad.png)
+The original project was built using Java Swing and Threads.
 
-### How you can support me:
-<a href="https://www.buymeacoffee.com/w9h0f8K" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+This version includes gameplay and UI improvements while keeping the core structure intact.
 
-### How to run the project:
+---
 
-#### Requirements:
-* Java runtime installed
-* Alternatively: Docker
+## 🔥 What's New in This Version
 
-#### How to play the game:
-* Just download the SnakeGame.jar file
-* Run it
-* Start playing with the arrows keys
-* If you lose, just close it and re-open it (I will add a restart button possibly)
+- Slower and smoother default snake speed
+- Speed control using `+` and `-` keys
+- Improved modern UI colors (dark theme)
+- Rounded grid cells
+- Reliable keyboard handling using Swing Key Bindings
+- Cleaner redraw logic (no flickering)
 
-#### How to run on Mac OSX with Docker:
-* Install [Xquartz](https://www.xquartz.org/)
-* Launch XQuartz. Under the XQuartz menu, select Preferences
-* Go to the security tab and ensure "Allow connections from network clients" is checked.
-* In XQuartz terminal: Run xhost + ${hostname} to allow connections to the macOS host *
-* run ```sudo docker-compose up --build```
+---
 
-#### Troubleshooting (No X11 DISPLAY variable was set):
-* If on linux make sure you don't have a headless version of Java installed
-* Otherwise check to make sure display environment variable is set
-```
-export DISPLAY=:0.0
-```
+## 🎮 How It Works
 
-### Mentions
-#### Blog Posts:
-- [hackr.io](https://hackr.io/blog/java-projects)
-- [NullClass](https://nullclass.com/free-java-projects-for-beginners-2021-with-source-code/)
-- [niithanoi.edu.vn](https://niithanoi.edu.vn/10-project-java-mien-phi-danh-cho-nguoi-moi-hoc.html#h2-title-10) 
+The game uses:
 
-#### Academia:
-- [NCU CSIE Taiwan Uni.](https://www.csie.ntu.edu.tw/~d00922011/java/304/java.html)
+- Java Swing for UI
+- A separate Thread for the game loop
+- 20x20 grid layout
+- Dynamic snake body tracking using ArrayList
+- Collision detection (self-bite + food)
+
+---
+
+## ▶ How to Run
+
+### Requirements:
+- Java installed (JDK 8+ recommended)
+
+### Run from Source:
+```bash
+javac *.java
+java Main

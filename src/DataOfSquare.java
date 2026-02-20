@@ -1,23 +1,37 @@
-import java.util.ArrayList;
 import java.awt.Color;
+import java.util.ArrayList;
 
+/**
+ * Represents one cell in the grid.
+ * Each cell has:
+ * - a state (EMPTY / FOOD / SNAKE)
+ * - a SquarePanel (UI component)
+ */
 public class DataOfSquare {
 
-	
-	//ArrayList that'll contain the colors
-	ArrayList<Color> C =new ArrayList<Color>();
-	int color; //2: snake , 1: food, 0:empty 
-	SquarePanel square;
-	public DataOfSquare(int col){
-		
-		//Lets add the color to the arrayList
-		C.add(Color.darkGray);//0
-		C.add(Color.BLUE);    //1
-		C.add(Color.white);   //2
-		color=col;
-		square = new SquarePanel(C.get(color));
-	}
-	public void lightMeUp(int c){
-		square.ChangeColor(C.get(c));
-	}
+    // Color palette for each state
+    // 0 = EMPTY, 1 = FOOD, 2 = SNAKE
+    private final ArrayList<Color> palette = new ArrayList<>();
+
+    int colorState;
+    SquarePanel square;
+
+    public DataOfSquare(int initialState) {
+
+        // UI theme colors (modern dark style)
+        palette.add(new Color(15, 18, 35));    // 0 = EMPTY (dark background)
+        palette.add(new Color(255, 80, 120));  // 1 = FOOD  (pink/red)
+        palette.add(new Color(0, 220, 140));   // 2 = SNAKE (green)
+
+        colorState = initialState;
+        square = new SquarePanel(palette.get(colorState));
+    }
+
+    /**
+     * Updates this cell's color state and repaints the UI.
+     */
+    public void lightMeUp(int state) {
+        colorState = state;
+        square.ChangeColor(palette.get(state));
+    }
 }

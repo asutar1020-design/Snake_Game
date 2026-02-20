@@ -1,4 +1,4 @@
-MIT License
+# MIT License
 
 Copyright (c) 2017 Hexadeciman
 
@@ -19,3 +19,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+# Snake Game (Enhanced)
+
+This project is an modified version of the original Snake Game by **Hexadeciman**.
+Licensed under the **MIT License**.
+
+## Changes by Ashwini Sutar
+- Slower snake speed (better gameplay)
+- Improved UI colors and rounded cells
+- Reliable keyboard controls using Swing Key Bindings

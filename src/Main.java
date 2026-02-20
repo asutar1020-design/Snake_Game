@@ -1,17 +1,23 @@
 import javax.swing.JFrame;
+import javax.swing.SwingUtilities;
 
 public class Main {
 
-	public static void main(String[] args) {
+    public static void main(String[] args) {
 
-		//Creating the window with all its awesome snaky features
-		Window f1= new Window();
-		
-		//Setting up the window settings
-		f1.setTitle("Snake");
-		f1.setSize(300,300);
-		f1.setVisible(true);
-		f1.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);             
+        // Always create Swing UI on the Event Dispatch Thread (EDT) for thread-safety.
+        SwingUtilities.invokeLater(() -> {
+            Window window = new Window();
 
-	}
+            // Basic window configuration.
+            window.setTitle("Snake Game");
+            window.setSize(420, 460);              // Comfortable size for a 20x20 grid
+            window.setResizable(false);            // Prevent grid distortion
+            window.setLocationRelativeTo(null);    // Center on screen
+            window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+            window.setVisible(true);
+            window.requestFocusInWindow();         // Ensure key events are captured
+        });
+    }
 }
